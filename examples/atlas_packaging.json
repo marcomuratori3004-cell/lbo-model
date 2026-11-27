@@ -1,0 +1,31 @@
+{
+  "company": "Atlas Specialty Packaging (illustrative)",
+  "currency": "EUR",
+  "entry_year": 2025,
+  "ltm_revenue": 1200.0,
+  "ltm_ebitda": 180.0,
+  "entry_multiple": 10.0,
+  "revenue_growth":    [0.06, 0.06, 0.055, 0.05, 0.045, 0.04, 0.04],
+  "ebitda_margin":     [0.155, 0.162, 0.168, 0.172, 0.175, 0.177, 0.178],
+  "da_pct_revenue":    [0.035, 0.035, 0.034, 0.034, 0.033, 0.033, 0.033],
+  "capex_pct_revenue": [0.040, 0.038, 0.036, 0.035, 0.035, 0.034, 0.034],
+  "nwc_pct_revenue":   [0.100, 0.099, 0.098, 0.097, 0.096, 0.095, 0.095],
+  "base_nwc": 121.0,
+  "tax_rate": 0.25,
+  "tranches": [
+    {"name": "Term Loan B", "multiple_of_ebitda": 4.0, "rate": 0.0775, "amortization_pct": 0.01, "sweep": true, "maturity_years": 7},
+    {"name": "Senior Notes", "multiple_of_ebitda": 1.5, "rate": 0.0850, "maturity_years": 8},
+    {"name": "HoldCo PIK", "multiple_of_ebitda": 0.5, "rate": 0.1150, "pik": true, "maturity_years": 9}
+  ],
+  "revolver": {"commitment": 100.0, "rate": 0.0700, "undrawn_fee": 0.0035},
+  "exit_multiple": 10.0,
+  "minimum_cash": 25.0,
+  "cash_to_balance_sheet": 25.0,
+  "transaction_fee_pct": 0.02,
+  "financing_fee_pct": 0.025,
+  "financing_fee_amort_years": 7,
+  "sweep_pct": 1.0,
+  "management_option_pool": 0.08,
+  "average_balance_interest": true,
+  "exit_year": 5
+}
